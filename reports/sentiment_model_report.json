@@ -1,0 +1,90 @@
+{
+  "generated_at_utc": "2026-08-10T22:02:35Z",
+  "corpus": {
+    "name": "Financial PhraseBank v1.0",
+    "member": "FinancialPhraseBank-v1.0/Sentences_66Agree.txt",
+    "citation": "Malo, P., Sinha, A., Korhonen, P., Wallenius, J. and Takala, P. (2014). Good debt or bad debt: Detecting semantic orientations in economic texts. Journal of the Association for Information Science and Technology.",
+    "source_url": "https://raw.githubusercontent.com/neoyipeng2018/FinancialPhraseBank-v1.0/main/FinancialPhraseBank-v1.0.zip",
+    "n_sentences": 4217,
+    "label_counts": {
+      "neutral": 2535,
+      "positive": 1168,
+      "negative": 514
+    }
+  },
+  "trained_classifier_holdout": {
+    "n_train": 3162,
+    "n_test": 1055,
+    "accuracy": 0.7914691943127962,
+    "macro_f1": 0.7368202602070982,
+    "weighted_f1": 0.790843726718383,
+    "report": {
+      "negative": {
+        "precision": 0.6842105263157895,
+        "recall": 0.6046511627906976,
+        "f1-score": 0.6419753086419753,
+        "support": 129.0
+      },
+      "neutral": {
+        "precision": 0.8569182389937107,
+        "recall": 0.8596214511041009,
+        "f1-score": 0.8582677165354331,
+        "support": 634.0
+      },
+      "positive": {
+        "precision": 0.6950819672131148,
+        "recall": 0.726027397260274,
+        "f1-score": 0.7102177554438861,
+        "support": 292.0
+      },
+      "accuracy": 0.7914691943127962,
+      "macro avg": {
+        "precision": 0.7454035775075383,
+        "recall": 0.7301000037183575,
+        "f1-score": 0.7368202602070982,
+        "support": 1055.0
+      },
+      "weighted avg": {
+        "precision": 0.7910078254435818,
+        "recall": 0.7914691943127962,
+        "f1-score": 0.790843726718383,
+        "support": 1055.0
+      }
+    }
+  },
+  "engine_benchmark": {
+    "vader": {
+      "display_name": "VADER (general purpose)",
+      "accuracy": 0.5772511848341232,
+      "macro_f1": 0.5246280997931828,
+      "weighted_f1": 0.5848170651032094,
+      "predicted_label_share": {
+        "positive": 0.4777251184834123,
+        "neutral": 0.41800947867298577,
+        "negative": 0.10426540284360189
+      }
+    },
+    "loughran_mcdonald": {
+      "display_name": "Loughran-McDonald (finance lexicon)",
+      "accuracy": 0.5819905213270142,
+      "macro_f1": 0.47398520582751064,
+      "weighted_f1": 0.5760762104497306,
+      "predicted_label_share": {
+        "neutral": 0.6492890995260664,
+        "positive": 0.1924170616113744,
+        "negative": 0.15829383886255924
+      }
+    },
+    "trained_classifier": {
+      "display_name": "Trained finance classifier (PhraseBank)",
+      "accuracy": 0.7914691943127962,
+      "macro_f1": 0.7368202602070982,
+      "weighted_f1": 0.790843726718383,
+      "predicted_label_share": {
+        "neutral": 0.6028436018957346,
+        "positive": 0.2890995260663507,
+        "negative": 0.1080568720379147
+      }
+    }
+  }
+}
