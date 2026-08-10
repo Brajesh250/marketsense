@@ -29,6 +29,10 @@ data/raw/*
 .cache/
 *.joblib
 !models/.gitkeep
+# The sentiment classifier IS committed: it is small, deterministic, and the
+# deployed app needs it at serving time. Everything else in models/ is a
+# training by-product regenerable from scripts/run_experiment.py.
+!models/phrasebank_sentiment.joblib
 .ipynb_checkpoints/
 .DS_Store
 
