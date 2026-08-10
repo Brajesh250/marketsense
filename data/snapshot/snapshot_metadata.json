@@ -1,0 +1,24 @@
+{
+  "source_name": "StockNet financial message corpus (Xu & Cohen, ACL 2018)",
+  "source_url": "https://github.com/yumoxu/stocknet-dataset",
+  "built_at_utc": "2026-08-10T22:08:12Z",
+  "messages_ingested": 119001,
+  "messages_aligned": 119001,
+  "share_published_after_close": 0.3026,
+  "ticker_sessions_with_news": 10478,
+  "tickers_with_news": 79,
+  "min_messages_per_session": 3,
+  "news_start_date": "2014-01-02",
+  "news_end_date": "2016-03-31",
+  "price_start_date": "2012-09-04",
+  "price_end_date": "2017-09-01",
+  "price_ticker_sessions": 98786,
+  "headline_sample_rows": 4000,
+  "sentiment_engines": [
+    "vader",
+    "loughran_mcdonald",
+    "trained_classifier"
+  ],
+  "alignment_rule": "Message timestamps are converted from UTC to America/New_York; messages at or after 16:00 local roll to the next calendar day, then roll forward over weekends and holidays to the next real session.",
+  "redistribution_note": "Only aggregated daily features and a 4,000-row illustrative message sample are committed. The full corpus stays with its original publisher."
+}
