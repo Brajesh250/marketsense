@@ -1,0 +1,38 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+build/
+dist/
+
+# Environments
+.venv/
+venv/
+env/
+.env
+.env.*
+
+# Secrets and credentials
+*.pem
+*.key
+secrets.toml
+.streamlit/secrets.toml
+
+# Data: the raw corpus is large and belongs to its original publisher. It is
+# downloaded on demand by scripts/build_dataset.py. The derived snapshot in
+# data/snapshot/ IS committed, because the published results depend on it.
+data/raw/*
+!data/raw/.gitkeep
+
+# Caches and artefacts
+.pytest_cache/
+.cache/
+*.joblib
+!models/.gitkeep
+.ipynb_checkpoints/
+.DS_Store
+
+# Logs
+*.log
+reports/run.log
+reports/build.log

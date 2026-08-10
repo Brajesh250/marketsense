@@ -1,0 +1,6 @@
+# Optional FinBERT support. Not required: the app runs fully on the three
+# lightweight engines. These packages add several hundred megabytes and are
+# impractical on free application hosting.
+-r requirements.txt
+torch==2.5.1
+transformers==4.46.3
